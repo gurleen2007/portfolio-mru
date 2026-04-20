@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Gurleen Kaur | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#FAFAFA",
+                        "surface": "#FFFFFF",
+                        "on-surface": "#333333",
+                        "on-background": "#333333",
+                        "primary": "#A388D1",
+                        "primary-container": "#E8DDF5",
+                        "on-primary-container": "#3E2762",
+                        "secondary": "#746F81",
+                        "secondary-container": "#F1F0F5",
+                        "on-secondary-container": "#2A2831",
+                        "surface-container": "#F4F4F4",
+                        "surface-container-low": "#F8F8F8",
+                        "surface-container-high": "#EDEDED",
+                        "surface-container-highest": "#E2E2E2",
+                        "outline": "#D1D1D1",
+                        "on-surface-variant": "#555555"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FAFAFA;
+            color: #333333;
+            min-height: max(884px, 100dvh);
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-nav {
+            background: rgba(250, 250, 250, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+
+<body class="bg-background selection:bg-primary-container selection:text-on-primary-container" data-mode="connect">
+    <!-- TopAppBar (Based on COMPONENTS_5) -->
+    <header class="fixed top-0 left-0 right-0 z-50">
+        <nav
+            class="bg-slate-50/70 dark:bg-slate-900/70 backdrop-blur-xl rounded-full mt-4 mx-auto w-[95%] max-w-7xl no-border shadow-sm shadow-purple-500/5 flex items-center justify-between px-6 py-4 transition-colors duration-300">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-purple-600 dark:text-purple-300"
+                    style='font-variation-settings: "FILL" 1;'>bubble_chart</span>
+                <span
+                    class="text-xl font-black tracking-tighter text-slate-800 dark:text-slate-100 font-['Plus_Jakarta_Sans']"
+                    style="">Gurleen's Tech Canvas</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="font-['Plus_Jakarta_Sans'] text-purple-700 dark:text-purple-300 font-semibold" href="#"
+                    style="">Home</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-slate-500 dark:text-slate-400 hover:text-purple-500 transition-colors"
+                    href="#about" style="">About</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-slate-500 dark:text-slate-400 hover:text-purple-500 transition-colors"
+                    href="#projects" style="">Projects</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-slate-500 dark:text-slate-400 hover:text-purple-500 transition-colors"
+                    href="#contact" style="">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <button
+                    class="bg-primary-container text-on-primary-container font-bold px-6 py-2.5 rounded-full text-sm hover:scale-105 active:scale-95 transition-all duration-300 shadow-sm"
+                    style="">
+                    Connect
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main class="pt-24 pb-32">
+        <!-- Hero Section -->
+        <section class="max-w-7xl mx-auto px-6 py-20 md:py-32 flex flex-col md:flex-row items-center gap-16" id="home">
+            <div class="w-full md:w-1/2 space-y-8 text-center md:text-left">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-xs font-bold tracking-widest uppercase"
+                    style="">
+                    <span class="material-symbols-outlined text-sm" style="">auto_awesome</span>
+                    CSE (AIML) Student
+                </div>
+                <h1 class="text-6xl md:text-8xl font-extrabold tracking-tighter text-on-surface leading-[0.95]"
+                    style="">
+                    Hi, I'm <span class="text-primary" style="">Gurleen</span> ✨
+                </h1>
+                <p class="text-xl md:text-2xl text-on-surface-variant font-medium leading-relaxed max-w-xl mx-auto md:mx-0"
+                    style="">
+                    Exploring AI &amp; Technology through the lens of creativity and innovation. Building the future,
+                    one line of code at a time.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4 justify-center md:justify-start">
+                    <button
+                        class="rounded-full bg-primary text-white px-8 py-4 font-bold shadow-xl shadow-primary/10 hover:scale-105 transition-all"
+                        style="">
+                        View Projects
+                    </button>
+                    <a href="resume.pdf" download
+                        class="rounded-full bg-white border border-outline px-8 py-4 text-on-surface font-bold hover:bg-surface-container-low transition-all flex items-center justify-center gap-2 cursor-pointer"
+                        style="">
+                        <span>Download Resume</span>
+                        <span class="material-symbols-outlined text-xl">download</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+                <div class="relative group">
+                    <!-- Profile Image. Note: Rename your uploaded image to 'profile.jpg' and place it in the same folder -->
+                    <img src="./profile.jpg" alt="Gurleen" class="rounded-[2.5rem] shadow-2xl object-cover w-[320px] md:w-[400px] border-4 border-white aspect-[3/4] group-hover:scale-[1.02] transition-transform duration-500" />
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section class="bg-white py-24 md:py-40 px-6" id="about">
+            <div class="max-w-5xl mx-auto flex flex-col md:flex-row gap-16 items-start">
+                <div class="w-full md:w-1/3">
+                    <h2 class="text-4xl font-extrabold tracking-tighter text-on-surface sticky top-32" style="">
+                        My <span class="text-primary" style="">Journey</span>
+                    </h2>
+                </div>
+                <div class="w-full md:w-2/3 space-y-10">
+                    <p class="text-2xl text-on-surface-variant leading-relaxed font-light" style="">
+                        Currently in my 1st year of <span class="font-bold text-on-surface" style="">B.Tech CSE
+                            (AIML)</span>,in Manav Rachna University . I am fascinated by how machines can learn and
+                        think. My path started with simple curiosity and has grown into a passion for building
+                        intelligent systems.
+                    </p>
+                    <p class="text-lg text-on-surface-variant leading-relaxed" style="">
+                        I believe that technology is a canvas for solving real-world problems. Whether it's crafting an
+                        intuitive UI or training a neural network, I approach every challenge with an eye for detail and
+                        a heart for design.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8 pt-8 border-t border-outline">
+                        <div class="">
+                            <span class="block text-5xl font-extrabold text-primary" style="">01</span>
+                            <span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant/60"
+                                style="">Years Coding</span>
+                        </div>
+                        <div class="">
+                            <span class="block text-5xl font-extrabold text-secondary"><br /></span>
+                            <span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant/60"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skills Section -->
+        <section class="max-w-7xl mx-auto px-6 py-24">
+            <div class="mb-16">
+                <h2 class="text-4xl font-extrabold tracking-tighter text-on-surface mb-2" style="">Technical Toolkit
+                </h2>
+                <p class="text-on-surface-variant" style="">The tools i am currently learning t  bring ideas to life.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Python -->
+                <div
+                    class="p-8 rounded-[2rem] bg-surface-container hover:bg-primary-container transition-all group duration-300">
+                    <div
+                        class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-primary" style="">code</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2" style="">Python</h3>
+                    <p class="text-sm text-on-surface-variant" style="">Data structures, automation scripts, and basic
+                        library implementations.</p>
+                </div>
+                <!-- AI/ML -->
+                <div
+                    class="p-8 rounded-[2rem] bg-surface-container hover:bg-primary-container transition-all group duration-300">
+                    <div
+                        class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-secondary" style="">psychology</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2" style="">AI / ML Basics</h3>
+                    <p class="text-sm text-on-surface-variant" style="">Linear regression, data preprocessing, and
+                        exploratory data analysis.</p>
+                </div>
+                <!-- C++ -->
+                <div
+                    class="p-8 rounded-[2rem] bg-surface-container hover:bg-primary-container transition-all group duration-300">
+                    <div
+                        class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-primary" style="">terminal</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2" style="">C (Basics)</h3>
+                    <p class="text-sm text-on-surface-variant" style="">Strong foundation in Object Oriented Programming
+                        and problem-solving.</p>
+                </div>
+                <!-- Web Development -->
+                <div
+                    class="p-8 rounded-[2rem] bg-surface-container hover:bg-primary-container transition-all group duration-300">
+                    <div
+                        class="w-12 h-12 bg-white rounded-full flex items-center justify-center mb-6 shadow-sm group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-secondary" style="">web</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2" style="">Web Dev(basics)</h3>
+                    <p class="text-sm text-on-surface-variant" style="">Creating responsive and aesthetic interfaces
+                        using HTML, CSS, and JS.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="py-24 bg-white px-6" id="projects">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex justify-between items-end mb-16">
+                    <div>
+                        <h2 class="text-5xl font-extrabold tracking-tighter text-on-surface" style="">Selected Works
+                        </h2>
+                        <p class="text-on-surface-variant mt-2" style="">A glimpse into my creative laboratory.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+                    <!-- Project 1 -->
+                    <div class="md:col-span-7 group">
+                        <div class="rounded-3xl overflow-hidden aspect-[16/9] mb-6 shadow-lg border border-outline/30">
+                            <img alt="Simple Chatbot"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                data-alt="Clean minimalist interface of a chatbot application with pastel purple bubbles and modern typography"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfyayJwf31otI0Uv0fU8mMaU-uRwp3nhUSe_zQvcP-dHXwIvy_Z9cRBbSIGDSFuGw1zeNKHgMCUIVjDhQxTGpoh0Rp9f_tH98ODsOV2VM4dzceDQIDvADrzs3iKz00PnabvXtwmPTbGHlQ-myuQ6HIuJmL5WjqM0RKCayusVF8o9Mh8D1osqR9hUMh0p50dQW3FB8Q5qKBiDqb9nBTEWheRQbjYOc4QIAgExxILO1KqkosF8-Ry69KbcpnJb6uW71UfGsqmEqbUF-J"
+                                style="" />
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2" style="">Simple Chatbot</h3>
+                        <p class="text-on-surface-variant mb-4" style="">A Python-based assistant leveraging basic NLP
+                            to interact with users.</p>
+                        <div class="flex gap-2">
+                            <span
+                                class="px-4 py-1.5 rounded-full bg-secondary-container text-xs font-bold text-on-secondary-container"
+                                style="">Python</span>
+                            <span
+                                class="px-4 py-1.5 rounded-full bg-secondary-container text-xs font-bold text-on-secondary-container"
+                                style="">NLP</span>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="md:col-span-5 md:mt-24 group">
+                        <div class="rounded-3xl overflow-hidden aspect-[4/5] mb-6 shadow-lg border border-outline/30">
+                            <img alt="Portfolio Website"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                                data-alt="Close-up of a designer's portfolio website layout featuring large serif titles and soft beige tones"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZR3u1dd1dJlSZyrnIimxnILF8vV-RpxMfujT2d9AxARPGbbKd7PYMAlt9LY4twCvB-WqsolpCSmXSw7DGe9Ih0iJxS7KtQFTmWU4RhJzXKN3MkCybOQ7VcmlOEAN4k-2ZM-YbKZzfEljtSNUNvwTNBRKr4GIpY2DsIFhsLqzNwwjV-irvr5uKzBFFZEaYnm6f6E_zyoI48aOtQef8pt-U9dUXipcp6e8cIYkCN7qZGldVXTk_QVzxC4qqelE5nnolBBqOP1UNAPdL"
+                                style="" />
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2" style="">Portfolio Website</h3>
+                        <p class="text-on-surface-variant mb-4" style="">A personal portfolio highlighting my skills,
+                            projects and growth as a student</p>
+                        <div class="flex gap-2">
+                            <span
+                                class="px-4 py-1.5 rounded-full bg-secondary-container text-xs font-bold text-on-secondary-container"><br /></span>
+                            <span
+                                class="px-4 py-1.5 rounded-full bg-secondary-container text-xs font-bold text-on-secondary-container"><br /></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Learning & Achievements (Bento) -->
+        <section class="max-w-7xl mx-auto px-6 py-24 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="md:col-span-2 bg-surface-container-low p-12 rounded-[2.5rem] border border-outline/20">
+                <h3 class="text-3xl font-extrabold tracking-tighter mb-10" style="">Currently Learning</h3>
+                <div class="space-y-8">
+                    <div class="flex items-center gap-6">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-primary-container flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-purple-700" style="">neurology</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg" style="">Deep Learning Specialization</h4>
+                            <p class="text-on-surface-variant text-sm" style="">Diving deep into neural networks and
+                                backpropagation.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-secondary-container flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-secondary" style="">functions</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg" style="">Advanced Algorithms</h4>
+                            <p class="text-on-surface-variant text-sm" style="">Optimizing complexity and mastering
+                                graph theory.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-white border border-outline/30 flex items-center justify-center shrink-0">
+                            <span class="material-symbols-outlined text-on-surface" style="">data_exploration</span>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg" style="">Data Visualization</h4>
+                            <p class="text-on-surface-variant text-sm" style="">Mastering Matplotlib and Seaborn for
+                                storytelling.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="bg-primary text-white p-12 rounded-[2.5rem] flex flex-col justify-between shadow-2xl shadow-primary/20">
+                <h3 class="text-3xl font-extrabold tracking-tighter" style="">Achievements</h3>
+                <ul class="space-y-5 mt-10">
+                    <li class="flex items-start gap-4" style=""><span class="material-symbols-outlined mt-0.5 text-sm"
+                            style="">verified</span><span class="font-medium" style="">Completed school with  good
+                            acadamic performance </span></li>
+                    <li class="flex items-start gap-4" style="">
+                        <span class="font-medium" style=""> <span
+                                style='font-family: "Material Symbols Outlined"; font-size: 14px; white-space: nowrap;'>verified</span> 
+                            Took part in Google Hackathon and in many tech associated workshops and event in my
+                            university</span>
+                    </li>
+                    <li class="flex items-start gap-4" style="">
+                        <span class="material-symbols-outlined mt-0.5 text-sm" style="">verified</span>
+                        <span class="font-medium" style="">Exploring programming and AI step by step  </span>
+                    </li>
+                </ul>
+                <div class="mt-10 pt-10 border-t border-white/20">
+                    <p class="text-sm font-medium opacity-80 italic" style=""><br /></p>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="max-w-7xl mx-auto px-6 py-24 text-center" id="contact">
+            <div class="max-w-2xl mx-auto space-y-12">
+                <div>
+                    <h2 class="text-5xl font-extrabold tracking-tighter mb-4" style="">Contact Me</h2>
+                    <p class="text-on-surface-variant text-lg" style="">Have a cool project or just want to chat about
+                        AI? My inbox is always open.</p>
+                </div>
+                <form class="space-y-4 text-left">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input
+                            class="w-full bg-white border border-outline rounded-2xl px-6 py-5 focus:ring-2 focus:ring-primary-container focus:border-primary transition-all placeholder:text-slate-400"
+                            placeholder="Name" type="text" />
+                        <input
+                            class="w-full bg-white border border-outline rounded-2xl px-6 py-5 focus:ring-2 focus:ring-primary-container focus:border-primary transition-all placeholder:text-slate-400"
+                            placeholder="Email" type="email" />
+                    </div>
+                    <textarea
+                        class="w-full bg-white border border-outline rounded-[2rem] px-6 py-5 focus:ring-2 focus:ring-primary-container focus:border-primary transition-all placeholder:text-slate-400"
+                        placeholder="Your Message" rows="5"></textarea>
+                    <button
+                        class="w-full rounded-full bg-primary text-white font-bold py-5 shadow-xl shadow-primary/20 hover:scale-[1.01] transition-transform"
+                        style="">
+                        Send Message
+                    </button>
+                </form>
+                <div class="flex justify-center pt-8">
+                    <div class="flex flex-wrap justify-center gap-4 w-full max-w-4xl mx-auto">
+                        <a class="flex flex-col md:flex-row items-center gap-3 px-6 py-4 bg-primary-container/40 hover:bg-primary hover:text-white rounded-2xl transition-all duration-300 hover:scale-[1.02] group w-full md:flex-1"
+                            href="mailto:gurleenkaur22007@gmail.com">
+                            <span
+                                class="material-symbols-outlined text-primary group-hover:text-white transition-colors">mail</span>
+                            <div class="text-left">
+                                <p class="text-[10px] uppercase tracking-widest font-bold opacity-60">Email</p>
+                                <p class="text-sm font-bold">gurleenkaur22007@gmail.com</p>
+                            </div>
+                        </a>
+                        <a class="flex flex-col md:flex-row items-center gap-3 px-6 py-4 bg-primary-container/40 hover:bg-primary hover:text-white rounded-2xl transition-all duration-300 hover:scale-[1.02] group w-full md:flex-1"
+                            href="https://linkedin.com/in/gurleen-kaur-a9a808375" target="_blank"
+                            rel="noopener noreferrer">
+                            <span class="text-2xl group-hover:scale-110 transition-transform">💼</span>
+                            <div class="text-left">
+                                <p class="text-[10px] uppercase tracking-widest font-bold opacity-60">LinkedIn</p>
+                                <p class="text-sm font-bold">linkedin.com/in/gurleen-kaur-a9a808375</p>
+                            </div>
+                        </a>
+                        <a class="flex flex-col md:flex-row items-center gap-3 px-6 py-4 bg-primary-container/40 hover:bg-primary hover:text-white rounded-2xl transition-all duration-300 hover:scale-[1.02] group w-full md:flex-1"
+                            href="https://github.com/Gurleen2007" target="_blank" rel="noopener noreferrer">
+                            <span class="text-2xl group-hover:scale-110 transition-transform">💻</span>
+                            <div class="text-left">
+                                <p class="text-[10px] uppercase tracking-widest font-bold opacity-60">GitHub</p>
+                                <p class="text-sm font-bold">github.com/Gurleen2007</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- BottomNavBar (Based on COMPONENTS_5) -->
+    <nav
+        class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-slate-50/80 dark:bg-slate-900/80 backdrop-blur-2xl z-50 rounded-t-[3rem] shadow-[0_-10px_40px_rgba(163,136,209,0.08)] md:hidden">
+        <a class="flex flex-col items-center justify-center bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-200 rounded-full px-5 py-2 translate-y-[-2px] transition-transform duration-300"
+            href="#home" style="">
+            <span class="material-symbols-outlined" style="">home</span>
+            <span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1"
+                style="">Home</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-purple-500 transition-colors"
+            href="#about" style="">
+            <span class="material-symbols-outlined" style="">folder_special</span>
+            <span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1"
+                style="">Work</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-purple-500 transition-colors"
+            href="#projects" style="">
+            <span class="material-symbols-outlined" style="">psychology</span>
+            <span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1" style="">AI
+                Lab</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-purple-500 transition-colors"
+            href="#contact" style="">
+            <span class="material-symbols-outlined" style="">person</span>
+            <span class="font-['Plus_Jakarta_Sans'] text-[10px] font-medium tracking-widest uppercase mt-1"
+                style="">Profile</span>
+        </a>
+    </nav>
+    <!-- Footer (Based on COMPONENTS_5) -->
+    <footer class="bg-slate-100/50 dark:bg-slate-950 w-full py-20 px-8">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
+            <div class="flex flex-col items-center md:items-start gap-2">
+                <span class="font-bold text-slate-800 dark:text-slate-200 text-xl tracking-tighter" style="">Gurleen's
+                    Tech Canvas</span>
+                <p class="font-['Plus_Jakarta_Sans'] text-sm text-slate-500 leading-relaxed" style="">© 2024 Built with
+                    Intention.</p>
+            </div>
+            <div class="flex gap-10">
+                <a class="font-['Plus_Jakarta_Sans'] text-sm text-slate-500 hover:text-purple-500 transition-opacity hover:opacity-70"
+                    href="#" style="">Archives</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-sm text-slate-500 hover:text-purple-500 transition-opacity hover:opacity-70"
+                    href="#" style="">Connect</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-sm text-slate-500 hover:text-purple-500 transition-opacity hover:opacity-70"
+                    href="#" style="">Process</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // --- 1. Colorful Mouse Tracking Particles ---
+            const canvas = document.createElement("canvas");
+            canvas.id = "particle-canvas";
+            canvas.className = "fixed top-0 left-0 w-full h-full pointer-events-none z-[9999]";
+            document.body.appendChild(canvas);
+            const ctx = canvas.getContext("2d");
+            
+            let width, height;
+            function resize() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+            }
+            window.addEventListener("resize", resize);
+            resize();
+
+            const particles = [];
+            const colors = ["#A388D1", "#F472B6", "#818CF8", "#34D399", "#FCD34D", "#F87171"]; 
+
+            class Particle {
+                constructor(x, y) {
+                    this.x = x;
+                    this.y = y;
+                    this.size = Math.random() * 8 + 2;
+                    this.speedX = Math.random() * 3 - 1.5;
+                    this.speedY = Math.random() * 3 - 1.5;
+                    this.color = colors[Math.floor(Math.random() * colors.length)];
+                    this.life = 1;
+                    this.decay = Math.random() * 0.02 + 0.015;
+                }
+                update() {
+                    this.x += this.speedX;
+                    this.y += this.speedY;
+                    this.life -= this.decay;
+                    this.size -= 0.1;
+                    if (this.size < 0) this.size = 0;
+                }
+                draw() {
+                    ctx.globalAlpha = Math.max(0, this.life);
+                    ctx.fillStyle = this.color;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            }
+
+            window.addEventListener("mousemove", (e) => {
+                const mouseX = e.clientX;
+                const mouseY = e.clientY;
+                for (let i = 0; i < 3; i++) {
+                    particles.push(new Particle(mouseX, mouseY));
+                }
+            });
+
+            window.addEventListener("touchmove", (e) => {
+                const touchX = e.touches[0].clientX;
+                const touchY = e.touches[0].clientY;
+                for (let i = 0; i < 3; i++) {
+                    particles.push(new Particle(touchX, touchY));
+                }
+            });
+
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+                for (let i = 0; i < particles.length; i++) {
+                    particles[i].update();
+                    particles[i].draw();
+                    if (particles[i].life <= 0 || particles[i].size <= 0) {
+                        particles.splice(i, 1);
+                        i--;
+                    }
+                }
+                requestAnimationFrame(animate);
+            }
+            animate();
+            
+            // --- 2. Motion / Entrance Animations ---
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('section').forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(40px)';
+                section.style.transition = 'opacity 0.8s ease-out, transform 0.8s ease-out';
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+
+</html>
